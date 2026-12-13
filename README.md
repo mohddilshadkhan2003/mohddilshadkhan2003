@@ -81,7 +81,7 @@ public class Dilshad {
   </tr>
 </table>
 
-Interested in **Java, Python, MVC, JDBC, JSP, MySQL, APIs, Microservices, and software engineering**.
+Interested in **Java, Python, Spring Boot, MVC, JDBC, JSP, MySQL, APIs, Microservices, and software engineering**.
 
 ---
 
