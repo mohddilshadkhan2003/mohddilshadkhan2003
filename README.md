@@ -97,6 +97,10 @@ Interested in **Java, Python, Spring Boot, MVC, JDBC, JSP, MySQL, APIs, Microser
   <img src="https://streak-stats.demolab.com?user=mohddilshadkhan2003&hide_border=true&background=0D1117&ring=7C3AED&fire=14F195&currStreakLabel=14F195&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=8B949E" alt="GitHub contribution streak" />
 </p>
 
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohddilshadkhan2003&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</p>
+
 ---
 
 ## ⟡ Education
